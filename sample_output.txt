@@ -1,0 +1,40 @@
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 3
+Enter a string first!
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 1
+Enter string: madam
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 2
+Reversed: madam
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 3
+Palindrome
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 4
+Stack (top to bottom): m a d a m
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 1
+Enter string: santosh
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 3
+Not a palindrome
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 1
+Enter string: 
+Empty string not allowed!
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 9
+Invalid choice!
+
+1.Enter string  2.Reverse  3.Palindrome check  4.Display stack  5.Exit
+Choice: 5
